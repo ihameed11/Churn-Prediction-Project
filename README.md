@@ -80,8 +80,8 @@ pip install -r requirements.txt
 pip install huggingface_hub
 python -c "from huggingface_hub import hf_hub_download; hf_hub_download(repo_id='jingang/TabICL', filename='tabicl-classifier-v2-20260212.ckpt', local_dir='pretrained')"
 
-# 4. Open Jupyter and run the notebooks in order
-jupyter lab
+# 4. Open Jupyter Notebook and run the notebooks in order
+jupyter notebook
 ```
 
 Run times on a laptop CPU: most notebooks take seconds to a few minutes. Model tuning (04, about 15–40 minutes) and TabICL predictions (04b, about 16 minutes) are cached in `outputs/models/`; delete the cache files to recompute them.
